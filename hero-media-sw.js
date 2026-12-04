@@ -227,6 +227,18 @@ const media = new Map([
   [
     "/wanaka-home-showcase/assets/top-gallery/compact-old-06-2ae723b0f6eb15.mp4",
     3371170
+  ],
+  [
+    "/wanaka-landing-preview/media/home-v2/top-gallery/van-gogh-cafe-terrace-hd-58e1484bea5b6c9f.mp4",
+    10664175
+  ],
+  [
+    "/wanaka-landing-preview/media/home-v2/top-gallery/van-gogh-cafe-terrace-native-258f43fba9e7965e.mp4",
+    14511205
+  ],
+  [
+    "/wanaka-landing-preview/media/home-v2/top-gallery/van-gogh-cafe-terrace-compat-7367bdcbf342e369.mp4",
+    18754927
   ]
 ]);
 const cacheName = 'wanaka-hero-edits-v1';
