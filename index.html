@@ -35,11 +35,9 @@
 .wanaka-home-v3 .v3-top-gallery__poster img,
 .wanaka-home-v3 .v3-top-gallery__media { object-position: 50% 48% }
 .wanaka-home-v3 .v3-top-gallery::after {
-  height: 100%;
-  background: linear-gradient(180deg, transparent 49%, rgb(14 14 16 / 10%) 59%, rgb(14 14 16 / 58%) 79%, rgb(14 14 16 / 72%) 92%, var(--v3-bg) 100%);
+  height: max(49.1667%, 360px);
+  background: linear-gradient(to bottom, rgb(16 16 18 / 0%), #101012);
 }
-.wanaka-home-v3 .v3-hero .v3-hero__copy {color: #f0efeb; text-shadow: 0 1px 6px #101012}
-.wanaka-home-v3 .v3-hero h1 {text-shadow: 0 2px 12px #101012aa}
 .wanaka-home-v3 .v3-hero.has-prompt-attachments {height:auto; min-height:max(calc(var(--hero-floor) + 92px), 100svh)}
 @media (max-width: 820px) and (orientation: portrait) {
   .wanaka-home-v3 .v3-hero { --hero-floor: 640px; padding-inline:16px; }
@@ -50,34 +48,72 @@
   .wanaka-home-v3 [data-scene="frog-swing"] :is(.v3-top-gallery__poster img,.v3-top-gallery__media) {object-position:50% 0%}
 }
 .v3-hero__intro { display: contents }
-.wanaka-home-v3 .v3-hero .v3-prompt { background-color: rgb(0 0 0 / 50%) }
-.wanaka-home-v3 .v3-prompt-suggestions button{background-color:rgb(20 20 22 / 72%)}
+.wanaka-home-v3 .v3-hero .v3-prompt,
+.wanaka-home-v3 .v3-hero .v3-prompt-suggestions button {
+  background-color: rgb(255 255 255 / 6%);
+  border: 1px solid rgb(255 255 255 / 10%);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.wanaka-home-v3 .v3-hero .v3-prompt-suggestions button:hover {
+  background-color: rgb(255 255 255 / 12%);
+}
 .wanaka-home-v3 .v3-hero textarea::placeholder{color:#d2d0cf}
 
 .wanaka-home-v3 [data-scene="gift-line"] :is(.v3-top-gallery__poster img,.v3-top-gallery__media) {object-position:50% 100%}
+@font-face {
+  font-family: "Wanaka Hero Roboto";
+  src: url("./media/hero-fonts/roboto-latin-600-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wanaka Prompt Poppins";
+  src: url("./media/hero-fonts/poppins-latin-400-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 @media (min-width: 1000px) {
   .wanaka-home-v3 .v3-hero {
-    --prompt-height: 122px;
-    padding-top: 0;
+    --hero-floor: min(640px, 100svh);
+    --hero-inset: clamp(18px, 3.05556svh, 48px);
   }
-  .wanaka-home-v3 .v3-hero .v3-top-gallery { height: 100svh }
+  .wanaka-home-v3 .v3-hero .v3-top-gallery { height: 100% }
   .wanaka-home-v3 .v3-hero__intro {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-end;
-    box-sizing: border-box;
-    min-height: calc(100svh - var(--prompt-height) - 12px);
-    padding-bottom: 24px;
+  }
+  .wanaka-home-v3 .v3-hero h1 {
+    width: min(1180px, calc(100vw - 48px));
+    height: auto;
+    --font-family-base: "Wanaka Hero Roboto", sans-serif;
+    font-size: clamp(40px, 3vw, 56px);
+    font-weight: 600;
+    line-height: 1.285714;
+    letter-spacing: 0;
+    color: white;
+  }
+  .wanaka-home-v3 .v3-hero .v3-hero__copy {
+    margin-top: 16px;
+    font-size: 15.8px;
+    line-height: 24px;
+    color: rgb(255 255 255 / 70%);
   }
   .wanaka-home-v3 .v3-hero .v3-prompt {
-    min-height: var(--prompt-height);
-    margin-top: 0;
+    min-height: 120px;
+    margin-top: clamp(24px, 4.07407svh, 44px);
   }
-  .wanaka-home-v3 .v3-top-gallery::after {
-    background:
-      radial-gradient(ellipse 44% 31% at 50% 89%, rgb(12 12 14 / 82%), transparent),
-      linear-gradient(180deg, transparent 51%, rgb(14 14 16 / 17%) 66%, rgb(14 14 16 / 48%) 85%, var(--v3-bg) 100%);
+  .wanaka-home-v3 .v3-hero .v3-prompt__actions { margin-top: auto }
+  .wanaka-home-v3 .v3-prompt textarea,
+  .wanaka-home-v3 .v3-prompt-suggestions button {
+    --font-family-base: "Wanaka Prompt Poppins", sans-serif;
+  }
+  .wanaka-home-v3 .v3-hero .v3-prompt-suggestions button {
+    height: 28px;
+    padding-block: 5px;
   }
 }
 @media (max-width: 680px) and (max-height: 780px) and (orientation: portrait) {
