@@ -103,6 +103,42 @@ const media = new Map([
   [
     "/wanaka-landing-preview/media/home-v2/top-gallery/edit-8-3e03913320fdd798.mp4",
     11257707
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-16-fc518bf14d1e94.mp4",
+    44540901
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-17-fab3922d7c36dd.mp4",
+    22201786
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-18-f857e846d4025e.mp4",
+    44492687
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-15-6ad47e6fe33152.mp4",
+    55901811
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-13-23025dcbb25b8d.mp4",
+    25707032
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-01-a1eaba5bb8718f.mp4",
+    16201666
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-07-c0db43d5a38915.mp4",
+    19758117
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-10-43dbc8f4c8522e.mp4",
+    34851769
+  ],
+  [
+    "/wanaka-home-showcase/assets/top-gallery/native-dec04-12-3b6ed93d66af70.mp4",
+    19654403
   ]
 ]);
 const cacheName = 'wanaka-hero-edits-v1';
